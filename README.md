@@ -1,9 +1,8 @@
-# Super Trunfo - Cadastro de Cartas (Nível Novato)
-
+# Super Trunfo - Cadastro de Cartas 
 Este projeto é o primeiro passo do jogo **Super Trunfo de Países/Cidades**, desenvolvido em C.  
 Neste nível, o objetivo é **cadastrar e exibir duas cartas**, praticando entrada e saída de dados.
 
----
+
 
 ## Funcionalidades
 - Cadastro de **2 cartas** contendo:
@@ -16,10 +15,10 @@ Neste nível, o objetivo é **cadastrar e exibir duas cartas**, praticando entra
   - Número de pontos turísticos
 - Exibição organizada das informações cadastradas.
 
----
+
 
 ## Tecnologias
 - Linguagem C
 - Compilador GCC
 
----
+
