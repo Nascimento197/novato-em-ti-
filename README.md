@@ -5,7 +5,7 @@ Neste nível, o objetivo é **cadastrar e exibir duas cartas**, praticando entra
 
 ---
 
-## 📌 Funcionalidades
+## Funcionalidades
 - Cadastro de **2 cartas** contendo:
   - Estado (A–H)
   - Código da carta (ex.: A01, B02)
@@ -18,7 +18,7 @@ Neste nível, o objetivo é **cadastrar e exibir duas cartas**, praticando entra
 
 ---
 
-## 🛠️ Tecnologias
+## Tecnologias
 - Linguagem C
 - Compilador GCC
 
