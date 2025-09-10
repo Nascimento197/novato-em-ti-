@@ -1,29 +1,25 @@
-#include <stdio.h>:
+# Super Trunfo - Cadastro de Cartas (Nível Novato)
 
-int main() 
-{
-    int carta jogador1, carta jogador 2;
-    printf("super trunfo-batalha de força\n");
-    printf("jogador1,valor da carta:95\n");
-    printf("jogador2,valor da carta:85\n");
-    scanf("%d", &carta_jogador1);
-    printf("jogador2,valor da carta:85\n");
-    scanf("%d", &carta_jogador2);
-    // impressao das cartas
-    printf("\n---cartas reveladas");
-    printf("jogador1,valor da carta,%d\n", carta_jogador1);
-    printf("jogador2,valor da carta,%d\n", carta_jogador2);
-    // comparação e resultado
-    if (carta_jogador1 > carta_jogador2)
-    {
-        printf("jogador1 venceu!\n");
-    }
-    else if (carta_jogador1 < carta_jogador2)
-    {
-        printf("jogador2 venceu!\n");
-    }
-    else
-    {
-        printf("empate!\n");
-        return;
-    }
+Este projeto é o primeiro passo do jogo **Super Trunfo de Países/Cidades**, desenvolvido em C.  
+Neste nível, o objetivo é **cadastrar e exibir duas cartas**, praticando entrada e saída de dados.
+
+---
+
+## 📌 Funcionalidades
+- Cadastro de **2 cartas** contendo:
+  - Estado (A–H)
+  - Código da carta (ex.: A01, B02)
+  - Nome da cidade
+  - População
+  - Área em km²
+  - PIB em bilhões de reais
+  - Número de pontos turísticos
+- Exibição organizada das informações cadastradas.
+
+---
+
+## 🛠️ Tecnologias
+- Linguagem C
+- Compilador GCC
+
+---
